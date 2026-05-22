@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do</title>
+    <link rel="stylesheet" href="todo.css" />
+  </head>
+  <body>
+    <div class="baslik">
+      <h1
+        style="
+          color: #d3291a;
+          text-shadow:
+            1px 1px 1px #9f1f13,
+            1px 2px 1px #9f1f13,
+            1px 3px 1px #9f1f13,
+            1px 4px 1px #9f1f13,
+            1px 5px 1px #9f1f13,
+            1px 6px 1px #9f1f13,
+            1px 7px 1px #9f1f13,
+            1px 8px 1px #9f1f13,
+            1px 9px 1px #9f1f13,
+            1px 10px 1px #9f1f13,
+            1px 18px 6px rgba(16, 16, 16, 0.4),
+            1px 22px 6px rgba(16, 16, 16, 0.2),
+            1px 25px 6px rgba(16, 16, 16, 0.2),
+            1px 30px 6px rgba(16, 16, 16, 0.4);
+        "
+      >
+        T
+      </h1>
+      <h1
+        style="
+          color: #0055bf;
+          text-shadow:
+            1px 1px 1px #023c83,
+            1px 2px 1px #023c83,
+            1px 3px 1px #023c83,
+            1px 4px 1px #023c83,
+            1px 5px 1px #023c83,
+            1px 6px 1px #023c83,
+            1px 7px 1px #023c83,
+            1px 8px 1px #023c83,
+            1px 9px 1px #023c83,
+            1px 10px 1px #023c83,
+            1px 18px 6px rgba(16, 16, 16, 0.4),
+            1px 22px 6px rgba(16, 16, 16, 0.2),
+            1px 25px 6px rgba(16, 16, 16, 0.2),
+            1px 30px 6px rgba(16, 16, 16, 0.4);
+        "
+      >
+        o
+      </h1>
+      <h1
+        style="
+          color: #2e2e2e;
+          text-shadow:
+            1px 1px 1px #1b1a1a,
+            1px 2px 1px #1b1a1a,
+            1px 3px 1px #1b1a1a,
+            1px 4px 1px #1b1a1a,
+            1px 5px 1px #1b1a1a,
+            1px 6px 1px #1b1a1a,
+            1px 7px 1px #1b1a1a,
+            1px 8px 1px #1b1a1a,
+            1px 9px 1px #1b1a1a,
+            1px 10px 1px #1b1a1a,
+            1px 18px 6px rgba(16, 16, 16, 0.4),
+            1px 22px 6px rgba(16, 16, 16, 0.2),
+            1px 25px 6px rgba(16, 16, 16, 0.2),
+            1px 30px 6px rgba(16, 16, 16, 0.4);
+        "
+      >
+        -
+      </h1>
+      <h1
+        style="
+          color: #237841;
+          text-shadow:
+            1px 1px 1px #164d29,
+            1px 2px 1px #164d29,
+            1px 3px 1px #164d29,
+            1px 4px 1px #164d29,
+            1px 5px 1px #164d29,
+            1px 6px 1px #164d29,
+            1px 7px 1px #164d29,
+            1px 8px 1px #164d29,
+            1px 9px 1px #164d29,
+            1px 10px 1px #164d29,
+            1px 18px 6px rgba(16, 16, 16, 0.4),
+            1px 22px 6px rgba(16, 16, 16, 0.2),
+            1px 25px 6px rgba(16, 16, 16, 0.2),
+            1px 30px 6px rgba(16, 16, 16, 0.4);
+        "
+      >
+        D
+      </h1>
+      <h1
+        style="
+          color: #fe8a18;
+          text-shadow:
+            1px 1px 1px #b36211,
+            1px 2px 1px #b36211,
+            1px 3px 1px #b36211,
+            1px 4px 1px #b36211,
+            1px 5px 1px #b36211,
+            1px 6px 1px #b36211,
+            1px 7px 1px #b36211,
+            1px 8px 1px #b36211,
+            1px 9px 1px #b36211,
+            1px 10px 1px #b36211,
+            1px 18px 6px rgba(16, 16, 16, 0.4),
+            1px 22px 6px rgba(16, 16, 16, 0.2),
+            1px 25px 6px rgba(16, 16, 16, 0.2),
+            1px 30px 6px rgba(16, 16, 16, 0.4);
+        "
+      >
+        o
+      </h1>
+
+    </div>
+
+    <div id="giris-kapsayicisi" class="giris-kutusu">
+      <h2 class="giris-basligi">LOGIN</h2>
+      <div class="giris-alanlari">
+        <input type="text" id="kullanici-adi" placeholder="Username" class="lego-girdisi">
+        <input type="password" id="sifre" placeholder="Password" class="lego-girdisi">
+      </div>
+      <div class="giris-butonlari">
+        <button id="giris-yap-btn" class="lego-butonu">LOGIN</button>
+        <button id="kayit-ol-btn" class="lego-butonu ikincil">REGISTER</button>
+      </div>
+      <p id="mesaj-alani" class="giris-mesaji"></p>
+    </div>
+
+    <div id="todo-tahtasi" style="display: none;">
+      <div class="gorev">
+        <button
+          id="Ekle"
+          style="background-image: url(Dosyalar/Blok.png); background-size: cover"
+        >
+          <h1>ADD</h1>
+        </button>
+
+        <button
+          id="BoyaButon"
+          style="background-image: url(Dosyalar/Blok.png); background-size: cover"
+        >
+          <h1>PAINT</h1>
+        </button>
+
+        <button
+          id="duzen"
+          style="background-image: url(Dosyalar/Blok.png); background-size: cover"
+        >
+          <h1>EDIT</h1>
+        </button>
+
+        <button
+          id="Bul"
+          style="background-image: url(Dosyalar/Blok.png); background-size: cover"
+        >
+          <h1>FIND</h1>
+        </button>
+
+        <button
+          id="Cikis"
+          style="background-image: url(Dosyalar/Blok.png); background-size: cover"
+        >
+          <h1>EXIT</h1>
+        </button>
+      </div>
+
+      <div class="Bilgi">
+        <img src="Dosyalar/notlar.png" alt="notlar">
+      </div>
+
+      <div class="lego" id="lego">
+        
+      </div>
+    </div>
+
+    <script src="todo.js"></script>
+  </body>
+</html>

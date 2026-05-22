@@ -1,0 +1,48 @@
+services:
+  db:
+    container_name: todo_db
+    image: postgres:15-alpine
+    restart: always
+    environment:
+      - POSTGRES_DB=tododb
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=todo_yavuzlar
+    ports:
+      - 5432:5432
+    networks:
+      - todo-api
+
+  api:
+    container_name: todo_api
+    build:
+      context: .
+      dockerfile: Backend/Dockerfile
+    ports:
+      - "8080:8080"
+    restart: always
+    environment:
+      - DB_HOST=db
+      - DB_PORT=5432
+      - DB_USER=postgres
+      - DB_PASSWORD=todo_yavuzlar
+      - DB_NAME=tododb
+    depends_on:
+      - db
+    networks:
+      - todo-api
+
+  frontend:
+    container_name: todo_frontend
+    build:
+      context: .
+      dockerfile: Frontend/Dockerfile
+    ports:
+      - "8081:80"
+    restart: always
+    depends_on:
+      - api
+    networks:
+      - todo-api
+
+networks:
+  todo-api:

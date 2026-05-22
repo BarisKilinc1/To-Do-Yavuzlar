@@ -1,0 +1,247 @@
+@font-face {
+    font-family: Lego;
+    src: url(Dosyalar/ClickyBricks2Regular-nRGD4.ttf);
+}
+@font-face {
+    font-family: Lego-yazi;
+    src: url(Dosyalar/Legothick.ttf);
+}
+@font-face {
+    font-family: gorev-yazi;
+    src: url(Dosyalar/Boldonse-Regular.ttf);
+}
+
+body {
+background-image: url("Dosyalar/Bg.jpg");
+font-family: Lego;
+}
+
+.baslik {
+    
+    display:flex;
+    justify-content: center;
+    font-size: 45px;
+    height: 197px;
+    z-index: 9;
+    
+    
+    
+    
+}
+.gorev {
+    
+    position: fixed;
+    left:480px;
+    display: flex;
+    justify-content: center; 
+    gap: 40px;               
+    
+}
+
+.gorev button {
+    width: 80px;           
+    height: 80px;           
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+                 
+}   
+
+.gorev h1{
+    font-family: Lego-yazi;
+    font-size: 28px;
+    color: white;
+    padding: 4px;
+    
+}
+
+.blok {
+
+    position: absolute; 
+    width: 200px;
+    height: 65px;
+    background-image: url("Dosyalar/Görev.png");
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-family: gorev-yazi; 
+    font-size: 20px;
+    text-align: center;
+    padding-bottom: 7.5px;
+    padding-top: 7.5px; 
+    cursor: grab; 
+    border: solid 1px;
+    border-color: rgb(160, 158, 158);
+    user-select: none;
+    
+}
+.cöp {
+    width: 60px;
+    height: 100px;
+    background-image: url("Dosyalar/çöp.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: fixed; 
+    bottom: 20px;
+    left: 20px;
+   
+}
+.yesilblok {
+
+    position: absolute; 
+    width: 200px;
+    height: 65px;
+    background-image: url("Dosyalar/YesilBlok.png");
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: gorev-yazi; 
+    font-size: 20px;
+    text-align: center;
+    padding-bottom: 7.5px;
+    padding-top: 7.5px; 
+    cursor: grab; 
+    border: solid 1px;
+    border-color: rgb(18, 55, 2);
+    user-select: none;
+    
+    
+    
+}
+
+.Bilgi img{
+    position: fixed;
+    right: 10px;
+    height: 300px;
+    width: 250px;
+    bottom: 10px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.boyama-aktif, .boyama-aktif * {
+    cursor: url('Dosyalar/cursor.cur'), auto !important;
+}
+
+.giris-kutusu {
+    position: fixed;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 380px;
+    background-color: #ffd200; 
+    border: 6px solid #000;
+    box-shadow: 
+        10px 10px 0px rgba(0, 0, 0, 0.3),
+        inset -6px -6px 0px #b39300,
+        inset 6px 6px 0px #fff780;
+    padding: 30px 20px;
+    border-radius: 12px;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.giris-basligi {
+    font-family: Lego;
+    font-size: 32px;
+    color: black;
+    margin: 0;
+    text-shadow: 
+        2px 2px 0px #fff,
+        4px 4px 0px #000;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.giris-alanlari {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.lego-girdisi {
+    width: 90%;
+    margin: 0 auto;
+    height: 45px;
+    border: 4px solid #000;
+    border-radius: 8px;
+    padding: 0 15px;
+    font-family: gorev-yazi;
+    font-size: 18px;
+    background-color: #fff;
+    outline: none;
+    box-shadow: inset 3px 3px 0px rgba(0,0,0,0.15);
+    transition: transform 0.1s ease;
+}
+
+.lego-girdisi:focus {
+    transform: scale(1.02);
+    border-color: #0055bf;
+}
+
+.giris-butonlari {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 10px;
+}
+
+.lego-butonu {
+    flex: 1;
+    height: 50px;
+    border: 4px solid #000;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: Lego-yazi;
+    font-size: 20px;
+    color: #fff;
+    background-color: #0055bf; 
+    box-shadow: 
+        inset -4px -4px 0px #002d66,
+        inset 4px 4px 0px #4d94ff;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lego-butonu.ikincil {
+    background-color: #237841; 
+    box-shadow: 
+        inset -4px -4px 0px #0e301a,
+        inset 4px 4px 0px #4cd97d;
+}
+
+.lego-butonu:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+}
+
+.lego-butonu:hover {
+    filter: brightness(1.1);
+}
+
+.giris-mesaji {
+    font-family: gorev-yazi;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    margin: 0;
+    min-height: 20px;
+    text-align: center;
+}
+
+#Cikis h1 {
+    font-size: 24px;
+    color: #fff;
+    text-shadow: 1px 1px 0 #000;
+}
